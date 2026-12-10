@@ -1225,21 +1225,10 @@ Tomorrow, you&#39;ll wake up and do it all again.
 //This game shows what living with obsessive-compulsive disorder (OCD) can feel like, including intrusive thoughts and compulsions.//
 
 [[Begin|start]]</tw-passagedata><tw-passagedata pid="53" name="AnxietyMood" tags="header" position="1050,25" size="100,100">{
-(if: $anxiety &gt;= 10)[
-(enchant: ?Page, (bg: &quot;#16161b&quot;) + (color: &quot;#c9c6c0&quot;) + (css: &quot;--img-blur: 4px; --img-gray: 100%;&quot;))(enchant: ?Passage, (css: &quot;letter-spacing: -0.03em; line-height: 1.35;&quot;))
-]
-
-(else-if: $anxiety &gt;= 7)[
-(enchant: ?Page, (bg: &quot;#3a3a40&quot;) + (color: &quot;#dedad3&quot;) + (css: &quot;--img-blur: 2.5px; --img-gray: 85%;&quot;))(enchant: ?Passage, (css: &quot;letter-spacing: -0.015em; line-height: 1.5;&quot;))
-]
-
-(else-if: $anxiety &gt;= 4)[
-(enchant: ?Page, (bg: &quot;#d9d4cb&quot;) + (color: &quot;#2b2b2b&quot;)]
-
-(else:)[
-(enchant: ?Page, (bg: &quot;#f4f1ea&quot;) + (color: &quot;#2b2b2b&quot;) + (css: &quot;--img-blur: 0px; --img-gray: 40%;&quot;))
-]
-
+(if: $anxiety &gt;= 10)[(enchant: ?Page, (bg: &quot;#16161b&quot;) + (color: &quot;#c9c6c0&quot;))(enchant: ?Passage, (css: &quot;letter-spacing: -0.03em; line-height: 1.35;&quot;))]
+(else-if: $anxiety &gt;= 7)[(enchant: ?Page, (bg: &quot;#3a3a40&quot;) + (color: &quot;#dedad3&quot;))(enchant: ?Passage, (css: &quot;letter-spacing: -0.015em; line-height: 1.5;&quot;))]
+(else-if: $anxiety &gt;= 4)[(enchant: ?Page, (bg: &quot;#d9d4cb&quot;) + (color: &quot;#2b2b2b&quot;))]
+(else:)[(enchant: ?Page, (bg: &quot;#f4f1ea&quot;) + (color: &quot;#2b2b2b&quot;))]
 }</tw-passagedata><tw-passagedata pid="54" name="LockUp" tags="" position="825,4450" size="100,100">&lt;img src=&quot;images/frontdoor.jpg&quot;&gt;
 
 {(set: $lockChecks to $lockChecks + 1)(if: $lockChecks &gt;= 2)[(set: $anxiety to $anxiety + 1)]}(if: $lockChecks is 1)[You go downstairs and check the front door.
